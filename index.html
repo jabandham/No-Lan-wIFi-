@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+  body {
+    width: 100%;
+    height: 100vh;
+    background: #000;
+    overflow: hidden;
+    color: #feda4a; 
+    font-family: 'Pathway Gothic One', sans-serif;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  /* Animated Stars Background */
+  .stars {
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: transparent url('https://s3-us-west-2.amazonaws.com/s.cdpn.io/123163/stars.png') repeat top center;
+    z-index: 0;
+  }
+
+  /* Fade effect to make text disappear at the top */
+  .fade {
+    position: absolute;
+    width: 100%;
+    height: 60vh;
+    top: 0;
+    background-image: linear-gradient(0deg, transparent, black 90%);
+    z-index: 2;
+    pointer-events: none;
+  }
+
+  .star-wars {
+    display: flex;
+    justify-content: center;
+    position: relative;
+    height: 800px;
+    width: 80%;
+    font-size: 350%;
+    font-weight: 600;
+    letter-spacing: 6px;
+    line-height: 150%;
+    perspective: 400px;
+    text-align: center; /* Centered the text */
+  }
+
+  .crawl {
+    position: relative;
+    top: 9999px;
+    transform-origin: 50% 100%;
+    animation: crawl 50s linear infinite;
+  }
+
+  .crawl > .title {
+    font-size: 80%;
+    text-align: center;
+  }
+
+  .crawl > .title h1 {
+    margin: 0 0 100px;
+    text-transform: uppercase;
+    font-size: 160%;
+  }
+
+  @keyframes crawl {
+    0% {
+      top: 600px;
+      transform: rotateX(25deg) translateZ(0);
+    }
+    100% { 
+      top: -5500px;
+      transform: rotateX(25deg) translateZ(-2500px);
+    }
+  }
+
+  .unblocked-link {
+    color: #4d97ff;
+    text-decoration: underline;
+    font-size: 1.2em;
+    display: block;
+    margin-top: 150px;
+    cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+<div class="stars"></div>
+<div class="fade"></div>
+
+<section class="star-wars">
+  <div class="crawl">
+    <div class="title">
+      <p>Episode Nolan</p>
+      <h1>No LAN wifi</h1>
+    </div>
+    
+    <p>hey nolan this is mohamed jabir raja mohamed from 5th period</p>
+
+    <p>No Lan bro has discovered the ultimate power of the Scratch Engine. While others were merely playing games, he was building them.</p>
+
+    <p>Armed no Lan with logic blocks and custom sprites, he has created a 5 nights at shellys that will test the reflexes of the bravest players in the 6th grade.</p>
+    
+    <p>hey nolan thank for visiting this thing bro i have a website just for No Lan</p>
+
+    <a href="https://www.youtube.com/watch?v=QDia3e12czc" class="unblocked-link" target="_blank">
+      Click here for more Unblocked Games only for Nolan Harnell bro!
+    </a>
+  </div>
+</section>
+
+</body>
+</html>
